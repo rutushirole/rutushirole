@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/AI%2FML-8A2BE2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OCR-FF6F00?style=for-the-badge" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
 ### 👩‍💻 About Me
