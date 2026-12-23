@@ -26,9 +26,9 @@
 - **Backend Development:** FastAPI, Flask, REST APIs, SQLAlchemy.
 - **AI/ML & LLM:** Machine Learning, LLM Integration, Qwen, Document Intelligence.
 - **OCR & Computer Vision:** Tesseract, PaddleOCR, EasyOCR, RapidOCR, OpenCV.
-- **Frontend Development:** React.js, JavaScript, HTML5, CSS3, Tailwind CSS.
+- **Frontend Development:** React.js, JavaScript, HTML5, CSS3.
 - **Databases:** MySQL, PostgreSQL, MongoDB.
-- **Authentication & Tools:** JWT, Git, GitHub, Postman, Docker.
+- **Authentication & Tools:** JWT, Git, GitHub, Postman.
 
 ### 📂 Featured Projects
 
